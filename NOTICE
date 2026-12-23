@@ -1,0 +1,13 @@
+crowd-law
+Copyright 2026 Edgar Uribe
+https://github.com/edgaruribe369/crowd-law
+
+The programs are licensed under the Apache License, Version 2.0 (see the file LICENSE).
+The texts, figures, papers and result files are licensed under the Creative Commons Attribution 4.0 International License, https://creativecommons.org/licenses/by/4.0/
+
+The result files hold counts and accuracies only, no text of the sources. They were measured with
+  SQuAD (Rajpurkar et al. 2016), CC BY-SA 4.0
+  MetaTool (Huang et al. 2023), MIT License
+  SmolLM2-135M (Apache 2.0)
+  all-MiniLM-L6-v2 (Apache 2.0), bge-small-en-v1.5 (MIT License), e5-small-v2 (MIT License)
+  published tables of Reimers and Gurevych (arXiv 2012.14210) and of Pradeep and others (arXiv 2305.11841)

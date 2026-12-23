@@ -1,0 +1,230 @@
+{
+ "run": "exam",
+ "model": "smol135",
+ "worlds": 128,
+ "texts": 384,
+ "events": {
+  "born": 128,
+  "right": 208,
+  "wrong": 0,
+  "born again": 48
+ },
+ "patches": 176,
+ "threshold": 0.5425487428903583,
+ "K": 32,
+ "kinds": {
+  "without name": {
+   "a": 0.9483870967741935,
+   "b": 0.025974025974025976,
+   "sizes": {
+    "8": {
+     "questions": 64,
+     "right bell": 0.875,
+     "right bell forecast": 0.833873957150753,
+     "right bell, first forecast": 0.8376530034026082,
+     "right answers": 0.859375,
+     "right answers forecast": 0.7951502634497394,
+     "right answers, first forecast": 0.798636105107609,
+     "worth of the right patch": 0.9821428571428571,
+     "worth of a wrong patch": 0.0,
+     "the 8 oldest": 0.859375
+    },
+    "16": {
+     "questions": 128,
+     "right bell": 0.78125,
+     "right bell forecast": 0.7619562129214436,
+     "right bell, first forecast": 0.7686966008885079,
+     "right answers": 0.75,
+     "right answers forecast": 0.7288123961501611,
+     "right answers, first forecast": 0.7350298181132454,
+     "worth of the right patch": 0.95,
+     "worth of a wrong patch": 0.03571428571428571,
+     "the 8 oldest": 0.765625
+    },
+    "32": {
+     "questions": 232,
+     "right bell": 0.6681034482758621,
+     "right bell forecast": 0.6812461203613762,
+     "right bell, first forecast": 0.6904092682516112,
+     "right answers": 0.6422413793103449,
+     "right answers forecast": 0.6543643518272636,
+     "right answers, first forecast": 0.6628165592108913,
+     "worth of the right patch": 0.9483870967741935,
+     "worth of a wrong patch": 0.025974025974025976,
+     "the 8 oldest": 0.734375
+    },
+    "64": {
+     "questions": 464,
+     "right bell": 0.5625,
+     "right bell forecast": 0.5965389539016058,
+     "right bell, first forecast": 0.6067792312852521,
+     "right answers": 0.5258620689655172,
+     "right answers forecast": 0.5762293542943258,
+     "right answers, first forecast": 0.5856751200016205,
+     "worth of the right patch": 0.9157088122605364,
+     "worth of a wrong patch": 0.024630541871921183,
+     "the 8 oldest": 0.5625
+    },
+    "128": {
+     "questions": 880,
+     "right bell": 0.4647727272727273,
+     "right bell forecast": 0.5143933197327885,
+     "right bell, first forecast": 0.5205974021016007,
+     "right answers": 0.44772727272727275,
+     "right answers forecast": 0.5004571476278398,
+     "right answers, first forecast": 0.506179874297153,
+     "worth of the right patch": 0.8997555012224939,
+     "worth of a wrong patch": 0.055201698513800426,
+     "the 8 oldest": 0.515625
+    },
+    "176": {
+     "questions": 1024,
+     "right bell": 0.4521484375,
+     "right bell forecast": 0.47896926022059816,
+     "right bell, first forecast": 0.4804336268516361,
+     "right answers": 0.4306640625,
+     "right answers forecast": 0.46778153211299245,
+     "right answers, first forecast": 0.4691322830339055,
+     "worth of the right patch": 0.8812095032397408,
+     "worth of a wrong patch": 0.058823529411764705,
+     "the 8 oldest": 0.484375
+    }
+   },
+   "all": {
+    "nothing awake": 0.0048828125,
+    "right patch": 0.896484375,
+    "right text in front": 0.751953125,
+    "text that rings in front": 0.37890625
+   },
+   "patch or text": {
+    "chosen by hand": {
+     "questions": 1024,
+     "places": 128,
+     "patch": 0.896484375,
+     "text": 0.751953125,
+     "patch minus text": 0.14453125,
+     "standard error over places": 0.013112273251813224
+    },
+    "chosen by the loudest bell": {
+     "questions": 1024,
+     "places": 128,
+     "patch": 0.4306640625,
+     "text": 0.37890625,
+     "patch minus text": 0.0517578125,
+     "standard error over places": 0.009457411701114044
+    }
+   }
+  },
+  "with name": {
+   "a": 0.9170305676855895,
+   "b": 0.0,
+   "sizes": {
+    "8": {
+     "questions": 64,
+     "right bell": 1.0,
+     "right bell forecast": 0.9960407022753109,
+     "right bell, first forecast": 0.9948716304757651,
+     "right answers": 0.953125,
+     "right answers forecast": 0.9133997706454817,
+     "right answers, first forecast": 0.9123276960694789,
+     "worth of the right patch": 0.953125,
+     "worth of a wrong patch": null,
+     "the 8 oldest": 0.953125
+    },
+    "16": {
+     "questions": 128,
+     "right bell": 1.0,
+     "right bell forecast": 0.9919272287674626,
+     "right bell, first forecast": 0.9896672713641028,
+     "right answers": 0.90625,
+     "right answers forecast": 0.9096275896994199,
+     "right answers, first forecast": 0.9075551396788716,
+     "worth of the right patch": 0.90625,
+     "worth of a wrong patch": null,
+     "the 8 oldest": 0.953125
+    },
+    "32": {
+     "questions": 232,
+     "right bell": 0.9870689655172413,
+     "right bell forecast": 0.9847905625606215,
+     "right bell, first forecast": 0.9809828933064838,
+     "right answers": 0.9051724137931034,
+     "right answers forecast": 0.9030830486363778,
+     "right answers, first forecast": 0.899591299538697,
+     "worth of the right patch": 0.9170305676855895,
+     "worth of a wrong patch": 0.0,
+     "the 8 oldest": 0.9375
+    },
+    "64": {
+     "questions": 464,
+     "right bell": 0.978448275862069,
+     "right bell forecast": 0.9732888498321939,
+     "right bell, first forecast": 0.9680888525485261,
+     "right answers": 0.8836206896551724,
+     "right answers forecast": 0.8925356264836712,
+     "right answers, first forecast": 0.8877670700226659,
+     "worth of the right patch": 0.8986784140969163,
+     "worth of a wrong patch": 0.2,
+     "the 8 oldest": 0.921875
+    },
+    "128": {
+     "questions": 880,
+     "right bell": 0.946590909090909,
+     "right bell forecast": 0.9563466020133182,
+     "right bell, first forecast": 0.9519643201044251,
+     "right answers": 0.8579545454545454,
+     "right answers forecast": 0.8769990673484578,
+     "right answers, first forecast": 0.8729803808817872,
+     "worth of the right patch": 0.9003601440576231,
+     "worth of a wrong patch": 0.10638297872340426,
+     "the 8 oldest": 0.890625
+    },
+    "176": {
+     "questions": 1024,
+     "right bell": 0.9541015625,
+     "right bell forecast": 0.9463627451052543,
+     "right bell, first forecast": 0.9440186346807189,
+     "right answers": 0.857421875,
+     "right answers forecast": 0.8678435653803642,
+     "right answers, first forecast": 0.8656939444670348,
+     "worth of the right patch": 0.8955987717502559,
+     "worth of a wrong patch": 0.06382978723404255,
+     "the 8 oldest": 0.90625
+    }
+   },
+   "all": {
+    "nothing awake": 0.005859375,
+    "right patch": 0.896484375,
+    "right text in front": 0.7607421875,
+    "text that rings in front": 0.73046875
+   },
+   "patch or text": {
+    "chosen by hand": {
+     "questions": 1024,
+     "places": 128,
+     "patch": 0.896484375,
+     "text": 0.7607421875,
+     "patch minus text": 0.1357421875,
+     "standard error over places": 0.012859865378795642
+    },
+    "chosen by the loudest bell": {
+     "questions": 1024,
+     "places": 128,
+     "patch": 0.857421875,
+     "text": 0.73046875,
+     "patch minus text": 0.126953125,
+     "standard error over places": 0.012781673158171348
+    }
+   }
+  }
+ },
+ "patch or text, where the patch has read only this text": {
+  "questions": 345,
+  "places": 44,
+  "patch": 0.7681159420289855,
+  "text": 0.7652173913043478,
+  "patch minus text": 0.002898550724637681,
+  "standard error over places": 0.01843426231951285
+ },
+ "foreign share of the readings": 0.0
+}

@@ -1,0 +1,138 @@
+[
+ {
+  "threshold": 0.543,
+  "patches": 176,
+  "right": 208,
+  "wrong": 0,
+  "born again": 48,
+  "places": 128
+ },
+ {
+  "threshold": 0.3,
+  "patches": 94,
+  "right": 162,
+  "wrong": 128,
+  "born again": 2,
+  "places": 92
+ },
+ {
+  "threshold": 0.32,
+  "patches": 105,
+  "right": 197,
+  "wrong": 82,
+  "born again": 0,
+  "places": 105
+ },
+ {
+  "threshold": 0.34,
+  "patches": 112,
+  "right": 218,
+  "wrong": 54,
+  "born again": 0,
+  "places": 112
+ },
+ {
+  "threshold": 0.36,
+  "patches": 118,
+  "right": 235,
+  "wrong": 31,
+  "born again": 0,
+  "places": 118
+ },
+ {
+  "threshold": 0.38,
+  "patches": 124,
+  "right": 244,
+  "wrong": 16,
+  "born again": 1,
+  "places": 123
+ },
+ {
+  "threshold": 0.4,
+  "patches": 125,
+  "right": 244,
+  "wrong": 15,
+  "born again": 2,
+  "places": 123
+ },
+ {
+  "threshold": 0.42,
+  "patches": 127,
+  "right": 245,
+  "wrong": 12,
+  "born again": 3,
+  "places": 124
+ },
+ {
+  "threshold": 0.44,
+  "patches": 132,
+  "right": 246,
+  "wrong": 6,
+  "born again": 6,
+  "places": 126
+ },
+ {
+  "threshold": 0.46,
+  "patches": 138,
+  "right": 237,
+  "wrong": 9,
+  "born again": 13,
+  "places": 125
+ },
+ {
+  "threshold": 0.48,
+  "patches": 143,
+  "right": 238,
+  "wrong": 3,
+  "born again": 16,
+  "places": 127
+ },
+ {
+  "threshold": 0.5,
+  "patches": 155,
+  "right": 228,
+  "wrong": 1,
+  "born again": 27,
+  "places": 128
+ },
+ {
+  "threshold": 0.52,
+  "patches": 167,
+  "right": 217,
+  "wrong": 0,
+  "born again": 39,
+  "places": 128
+ },
+ {
+  "threshold": 0.54,
+  "patches": 176,
+  "right": 208,
+  "wrong": 0,
+  "born again": 48,
+  "places": 128
+ },
+ {
+  "threshold": 0.56,
+  "patches": 188,
+  "right": 196,
+  "wrong": 0,
+  "born again": 60,
+  "places": 128
+ },
+ {
+  "threshold": 0.58,
+  "patches": 202,
+  "right": 182,
+  "wrong": 0,
+  "born again": 74,
+  "places": 128
+ },
+ {
+  "threshold": 0.6,
+  "patches": 220,
+  "right": 164,
+  "wrong": 0,
+  "born again": 92,
+  "places": 128
+ }
+]

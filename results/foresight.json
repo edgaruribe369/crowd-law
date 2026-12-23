@@ -1,0 +1,192 @@
+{
+ "table": {
+  "small crowd": 64,
+  "sizes": [
+   128,
+   256,
+   1024,
+   4096
+  ],
+  "exactly": [
+   0.0,
+   0.0,
+   0.005427045730095766,
+   0.1712193288145236
+  ],
+  "0.001 points": [
+   0.011228493275824947,
+   0.08868583685916595,
+   0.4460611152304184,
+   0.7625040907282609
+  ],
+  "0.1 points": [
+   0.05894346126714918,
+   0.2160645182441937,
+   0.6109563575342728,
+   0.8631743901534907
+  ],
+  "1 point": [
+   0.13899183420092348,
+   0.34828230995488946,
+   0.729726677619083,
+   0.9272979029172171
+  ],
+  "half as many, exactly, 1024": 0.1781976868636111,
+  "tail for 1024 and 64": 0.004977450126997165,
+  "tail for 4096 and 64": 0.16051244275877566,
+  "contexts whose exact curve decides within one point": {
+   "100": 19,
+   "1000": 59,
+   "1024": 59,
+   "10000": 183,
+   "1000000": 1822
+  },
+  "twin banks": {
+   "A": [
+    [
+     0.0,
+     0.814
+    ],
+    [
+     0.025,
+     0.186
+    ]
+   ],
+   "B": [
+    [
+     0.002398081534772182,
+     0.978
+    ],
+    [
+     0.4,
+     0.022
+    ]
+   ],
+   "largest difference up to 64": 0.011028209009779522,
+   "at": {
+    "16": [
+     0.9412278475148897,
+     0.9434149442139782
+    ],
+    "32": [
+     0.8988508174929583,
+     0.9078506344682957
+    ],
+    "64": [
+     0.8517401596693157,
+     0.8407119506595362
+    ],
+    "128": [
+     0.8214661917234882,
+     0.7209628099640852
+    ],
+    "1024": [
+     0.8140000000010501,
+     0.08387486763205551
+    ]
+   }
+  }
+ },
+ "check": {
+  "range": {
+   "random populations": 23627,
+   "drawn, but skipped (too close to 0 or 1, or no fall between the two sizes)": 16373,
+   "smallest distance to an end (negative = broken)": -1.5409895581797173e-13,
+   "largest gap between an end and the population that reaches it": 4.860556401808935e-13
+  },
+  "foresight": {
+   "random populations in exact fractions": 3000,
+   "broken": 0,
+   "largest share of the allowed error that was used": 1.0
+  }
+ },
+ "example": {
+  "from": [
+   [
+    20,
+    0.95
+   ],
+   [
+    40,
+    0.92
+   ]
+  ],
+  "to": {
+   "80": [
+    0.8628121883656513,
+    0.8937241608678375
+   ],
+   "200": [
+    0.7117076005167968,
+    0.882029148930262
+   ],
+   "1000": [
+    0.19718346141173965,
+    0.8816525764946379
+   ]
+  }
+ },
+ "ranks": {
+  "small crowd": 64,
+  "sizes": 1024,
+  "largest difference if all ranks agree within one point": 0.5570627845738056,
+  "A": [
+   [
+    0.0,
+    0.7
+   ],
+   [
+    0.010526315789473684,
+    0.28
+   ],
+   [
+    0.2,
+    0.02
+   ]
+  ],
+  "B": [
+   [
+    0.0017241379310344827,
+    0.93
+   ],
+   [
+    0.04,
+    0.07
+   ]
+  ],
+  "largest difference of any rank, all crowds up to 64": 0.00920312739511564,
+  "at 64": [
+   0.8437559146910575,
+   0.8395454011629433
+  ],
+  "at": [
+   0.700005568061883,
+   0.1591535121128363
+  ]
+ },
+ "scores": {
+  "right choice": {
+   "smallest f(1+a+b) - f(1+a) f(1+b), a and b up to 399": 0.0,
+   "random populations": 1500,
+   "smallest distance to the floor (negative = broken)": 0.0
+  },
+  "reciprocal rank": {
+   "smallest f(1+a+b) - f(1+a) f(1+b), a and b up to 399": 0.0,
+   "random populations": 1500,
+   "smallest distance to the floor (negative = broken)": 3.1872928222265173e-06
+  },
+  "discounted gain with one relevant text": {
+   "smallest f(1+a+b) - f(1+a) f(1+b), a and b up to 399": 0.0,
+   "random populations": 1500,
+   "smallest distance to the floor (negative = broken)": 2.887048475841425e-06
+  },
+  "cut off at rank 10": {
+   "smallest distance in the same random populations, cut at 10 and at 10": -0.022730606587725168,
+   "cut at 19 in the larger crowd": 4.299449509294612e-139,
+   "a population that breaks it: 63 strangers, each louder with chance 1/2; reciprocal rank up to 10 among 64 squared, and among 127": [
+    9.73145790414599e-20,
+    2.1129399063826792e-26
+   ]
+  }
+ }
+}

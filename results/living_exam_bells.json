@@ -1,0 +1,89 @@
+{
+ "events": {
+  "born": 128,
+  "right": 208,
+  "wrong": 0,
+  "born again": 48
+ },
+ "patches": 176,
+ "texts": 384,
+ "threshold": 0.5425487428903583,
+ "kinds": {
+  "with name": {
+   "8": {
+    "right bell": 1.0,
+    "forecast": 0.9960407022753109,
+    "first forecast": 0.9948716304757651,
+    "questions": 64
+   },
+   "16": {
+    "right bell": 1.0,
+    "forecast": 0.9919272287674626,
+    "first forecast": 0.9896672713641028,
+    "questions": 128
+   },
+   "32": {
+    "right bell": 0.9870689655172413,
+    "forecast": 0.9847905625606215,
+    "first forecast": 0.9809828933064838,
+    "questions": 232
+   },
+   "64": {
+    "right bell": 0.978448275862069,
+    "forecast": 0.9732888498321939,
+    "first forecast": 0.9680888525485261,
+    "questions": 464
+   },
+   "128": {
+    "right bell": 0.946590909090909,
+    "forecast": 0.9563466020133182,
+    "first forecast": 0.9519643201044251,
+    "questions": 880
+   },
+   "176": {
+    "right bell": 0.9541015625,
+    "forecast": 0.9463627451052543,
+    "first forecast": 0.9440186346807189,
+    "questions": 1024
+   }
+  },
+  "without name": {
+   "8": {
+    "right bell": 0.875,
+    "forecast": 0.833873957150753,
+    "first forecast": 0.8376530034026082,
+    "questions": 64
+   },
+   "16": {
+    "right bell": 0.78125,
+    "forecast": 0.7619562129214436,
+    "first forecast": 0.7686966008885079,
+    "questions": 128
+   },
+   "32": {
+    "right bell": 0.6681034482758621,
+    "forecast": 0.6812461203613762,
+    "first forecast": 0.6904092682516112,
+    "questions": 232
+   },
+   "64": {
+    "right bell": 0.5625,
+    "forecast": 0.5965389539016058,
+    "first forecast": 0.6067792312852521,
+    "questions": 464
+   },
+   "128": {
+    "right bell": 0.4647727272727273,
+    "forecast": 0.5143933197327885,
+    "first forecast": 0.5205974021016007,
+    "questions": 880
+   },
+   "176": {
+    "right bell": 0.4521484375,
+    "forecast": 0.47896926022059816,
+    "first forecast": 0.4804336268516361,
+    "questions": 1024
+   }
+  }
+ }
+}

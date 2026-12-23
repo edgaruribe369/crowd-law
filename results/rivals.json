@@ -1,0 +1,365 @@
+{
+ "bank": {
+  "run": "exam",
+  "patches": 176,
+  "k1 1.2, b 0.75": {
+   "with a name": 0.91015625,
+   "without": 0.671875
+  },
+  "pick, first of ties": {
+   "with a name": 0.91015625,
+   "without": 0.671875
+  },
+  "k1 1.5, b 0.75": {
+   "with a name": 0.912109375,
+   "without": 0.6630859375
+  },
+  "k1 0.9, b 0.40": {
+   "with a name": 0.9013671875,
+   "without": 0.6708984375
+  },
+  "k1 2.0, b 0.75": {
+   "with a name": 0.9140625,
+   "without": 0.6533203125
+  },
+  "one document per text": {
+   "with a name": 0.88671875,
+   "without": 0.56640625
+  },
+  "the name, looked up as a whole word, points to one place, the right one": {
+   "with a name": 1.0,
+   "without": 0.0
+  },
+  "questions in which some name stands": {
+   "with a name": 1.0,
+   "without": 0.0
+  },
+  "answers of the patches that keyword search wakes: still missing": 0,
+  "right answers when keyword search wakes the patch": {
+   "with a name": 0.826171875,
+   "without": 0.62109375
+  },
+  "right answers when a name is looked up and keyword search does the rest": {
+   "with a name": 0.896484375,
+   "without": 0.62109375
+  },
+  "bytes of a text, mean": 392.9453125
+ },
+ "bells": {
+  "as in the bank (opening against question, own scales)": {
+   "with a name": 0.9541015625,
+   "without": 0.4521484375
+  },
+  "same, recalculated": {
+   "with a name": 0.9541015625,
+   "without": 0.4521484375
+  },
+  "whole texts as bells": {
+   "with a name": 0.7685546875,
+   "without": 0.2890625
+  },
+  "whole texts, one scale for texts and questions": {
+   "with a name": 0.5546875,
+   "without": 0.1845703125
+  },
+  "no scaling, openings": {
+   "with a name": 0.529296875,
+   "without": 0.2060546875
+  },
+  "no scaling, whole texts": {
+   "with a name": 0.0302734375,
+   "without": 0.01171875
+  },
+  "center and scale from the exam's own openings and questions": {
+   "with a name": 0.9521484375,
+   "without": 0.4423828125
+  },
+  "worth of the right patch, questions about the places of the first patches": {
+   "32": {
+    "with a name": [
+     232,
+     0.9177489177489178
+    ],
+    "without": [
+     232,
+     0.9380952380952381
+    ],
+    "answers missing": 23
+   },
+   "64": {
+    "with a name": [
+     464,
+     0.8980477223427332
+    ],
+    "without": [
+     464,
+     0.9050925925925926
+    ],
+    "answers missing": 35
+   },
+   "128": {
+    "with a name": [
+     880,
+     0.9012629161882894
+    ],
+    "without": [
+     880,
+     0.9037758830694276
+    ],
+    "answers missing": 68
+   },
+   "176": {
+    "with a name": [
+     1024,
+     0.896484375
+    ],
+    "without": [
+     1024,
+     0.896484375
+    ],
+    "answers missing": 0
+   }
+  },
+  "a and b of Theorem 3 as the bank grows": {
+   "32": {
+    "with a name": {
+     "right bell": 0.9870689655172413,
+     "a, right answers when the right bell won": 0.9170305676855895,
+     "b, when a wrong one won": 0.0,
+     "answers missing": 0
+    },
+    "without": {
+     "right bell": 0.6681034482758621,
+     "a, right answers when the right bell won": 0.9483870967741935,
+     "b, when a wrong one won": 0.025974025974025976,
+     "answers missing": 0
+    }
+   },
+   "64": {
+    "with a name": {
+     "right bell": 0.978448275862069,
+     "a, right answers when the right bell won": 0.8986784140969163,
+     "b, when a wrong one won": 0.2,
+     "answers missing": 0
+    },
+    "without": {
+     "right bell": 0.5625,
+     "a, right answers when the right bell won": 0.9157088122605364,
+     "b, when a wrong one won": 0.024630541871921183,
+     "answers missing": 0
+    }
+   },
+   "128": {
+    "with a name": {
+     "right bell": 0.946590909090909,
+     "a, right answers when the right bell won": 0.9003601440576231,
+     "b, when a wrong one won": 0.10638297872340426,
+     "answers missing": 0
+    },
+    "without": {
+     "right bell": 0.4647727272727273,
+     "a, right answers when the right bell won": 0.8997555012224939,
+     "b, when a wrong one won": 0.055201698513800426,
+     "answers missing": 0
+    }
+   },
+   "176": {
+    "with a name": {
+     "right bell": 0.9541015625,
+     "a, right answers when the right bell won": 0.8955987717502559,
+     "b, when a wrong one won": 0.06382978723404255,
+     "answers missing": 0
+    },
+    "without": {
+     "right bell": 0.4521484375,
+     "a, right answers when the right bell won": 0.8812095032397408,
+     "b, when a wrong one won": 0.058823529411764705,
+     "answers missing": 0
+    }
+   }
+  }
+ },
+ "squad": {
+  "practice": {
+   "paragraphs": 2125,
+   "M": [
+    128,
+    1024,
+    2125
+   ],
+   "text": {
+    "right": [
+     0.7398741634870376,
+     0.5173798185732355,
+     0.4268235294117647
+    ],
+    "M90": 11,
+    "M50": 1176
+   },
+   "question": {
+    "right": [
+     0.8902415633273463,
+     0.7945297612890035,
+     0.7515294117647059
+    ],
+    "M90": 94,
+    "M50": 2120
+   }
+  },
+  "exam": {
+   "paragraphs": 6067,
+   "M": [
+    128,
+    1024,
+    4096,
+    6067
+   ],
+   "text": {
+    "right": [
+     0.7680544049793309,
+     0.5789593203650292,
+     0.42332136288141514,
+     0.3786055711224658
+    ],
+    "M90": 13,
+    "M50": 2048
+   },
+   "question": {
+    "right": [
+     0.8982583323819945,
+     0.8176859994217537,
+     0.7414604330758663,
+     0.7158397890225812
+    ],
+    "M90": 119,
+    "M50": 5997
+   }
+  }
+ },
+ "outer": {
+  "requests": 20614,
+  "level": 0.31370144367217967,
+  "ring": 0.4342194625012128,
+  "by length": {
+   "1-7": [
+    193,
+    0.010362694300518135
+   ],
+   "8-15": [
+    5413,
+    0.05468317014594495
+   ],
+   "16-31": [
+    10530,
+    0.4577397910731244
+   ],
+   "32-64": [
+    4478,
+    0.8559624832514515
+   ],
+   "1-15": [
+    5606,
+    0.053157331430610064
+   ]
+  },
+  "places let in": {
+   "with a name": 1.0,
+   "without": 1.0
+  },
+  "encyclopedia questions that ring": 0.016235371682874568,
+  "tools for the level": 99,
+  "level that 1% of the requests to half of the tools reach": {
+   "level": 0.4870213999414803,
+   "requests to the other half that ring": 0.013934426229508197,
+   "encyclopedia questions that ring": 8.241305422778968e-05,
+   "places let in": {
+    "with a name": 0.947265625,
+    "without": 0.76171875
+   },
+   "let in and the right bell": {
+    "with a name": 0.8115234375,
+    "without": 0.28125
+   },
+   "right bell on this scale": {
+    "with a name": 0.8369140625,
+    "without": 0.328125
+   }
+  },
+  "level that 5% of the requests to half of the tools reach": {
+   "level": 0.4308256125953502,
+   "requests to the other half that ring": 0.06680327868852459,
+   "encyclopedia questions that ring": 0.0006593044338223175,
+   "places let in": {
+    "with a name": 0.9970703125,
+    "without": 0.994140625
+   },
+   "let in and the right bell": {
+    "with a name": 0.8369140625,
+    "without": 0.3271484375
+   },
+   "right bell on this scale": {
+    "with a name": 0.8369140625,
+    "without": 0.328125
+   }
+  },
+  "mean over 1,000 random halves": {
+   "1%": {
+    "requests to the other half that ring": 0.010622528554878097,
+    "places let in, with a name": 0.9300859375,
+    "places let in, without": 0.7076728515625
+   },
+   "5%": {
+    "requests to the other half that ring": 0.051507488673455934,
+    "places let in, with a name": 0.9967646484375,
+    "places let in, without": 0.9878037109375
+   }
+  }
+ },
+ "luck": {
+  "mean miss at 1024 of somebody who knows the true chance of every sampled question, 64 questions": 0.04112815862628676,
+  "smallest": 0.038533319821322694,
+  "largest": 0.043111032723302044
+ },
+ "small bells and keywords, practice128": {
+  "without a name": {
+   "both right": 0.5771484375,
+   "only small bells": 0.0869140625,
+   "only keywords": 0.0791015625,
+   "neither": 0.2568359375
+  },
+  "right places, sum of the two scores": {
+   "0.125": {
+    "with a name": 0.9462890625,
+    "without": 0.6640625
+   },
+   "0.25": {
+    "with a name": 0.9453125,
+    "without": 0.6650390625
+   },
+   "0.5": {
+    "with a name": 0.939453125,
+    "without": 0.6650390625
+   },
+   "1": {
+    "with a name": 0.931640625,
+    "without": 0.669921875
+   },
+   "2": {
+    "with a name": 0.9228515625,
+    "without": 0.677734375
+   },
+   "4": {
+    "with a name": 0.9189453125,
+    "without": 0.66796875
+   }
+  },
+  "small bells alone": {
+   "with a name": 0.9443359375,
+   "without": 0.6640625
+  },
+  "keywords alone": {
+   "with a name": 0.9130859375,
+   "without": 0.65625
+  }
+ }
+}

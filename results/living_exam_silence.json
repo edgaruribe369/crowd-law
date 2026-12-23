@@ -1,0 +1,46 @@
+{
+ "threshold for texts": 0.5425487428903583,
+ "unrelated paragraphs": 6067,
+ "loudest bell for an unrelated paragraph, highest of all": 0.3920256656685407,
+ "loudest bell for texts of known worlds, lowest and median": [
+  0.3835412189756832,
+  0.6388928648957887
+ ],
+ "unrelated paragraphs that wake a patch, by number of patches": {
+  "8": 0.0,
+  "16": 0.0,
+  "32": 0.0,
+  "64": 0.0,
+  "128": 0.0,
+  "176": 0.0
+ },
+ "threshold of the outer bell for questions": 0.31370144367217967,
+ "unrelated questions": 6067,
+ "unrelated questions that wake a patch, by number of patches": {
+  "8": 0.0032965221691115872,
+  "16": 0.004779957145211801,
+  "32": 0.006428218229767595,
+  "64": 0.009724740398879182,
+  "128": 0.013186088676446349,
+  "176": 0.014834349761002143
+ },
+ "questions about the places let in": {
+  "without name": 1.0,
+  "with name": 1.0
+ },
+ "bit for bit against an untouched copy": {
+  "text": {
+   "run": 512,
+   "a bell rang": 0,
+   "silent": 512,
+   "silent and every output number identical": 512
+  },
+  "question": {
+   "run": 512,
+   "a bell rang": 7,
+   "silent": 505,
+   "silent and every output number identical": 505
+  }
+ },
+ "output numbers compared": 1918550016
+}

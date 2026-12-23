@@ -1,0 +1,17 @@
+{
+ "places with news": 32,
+ "recognized as known": 24,
+ "right patch woken": 32,
+ "stored patches": 176,
+ "stored patches changed without being woken": 0,
+ "new password, without name, patch that rings": 0.375,
+ "new password, without name, right patch": 0.7812,
+ "old password still given, without name, right patch": 0.1562,
+ "the seven other facts, without name, patch that rings": 0.4107,
+ "the seven other facts, without name, right patch": 0.9152,
+ "new password, with name, patch that rings": 0.5938,
+ "new password, with name, right patch": 0.625,
+ "old password still given, with name, right patch": 0.25,
+ "the seven other facts, with name, patch that rings": 0.9018,
+ "the seven other facts, with name, right patch": 0.9107
+}

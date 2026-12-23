@@ -1,0 +1,423 @@
+{
+ "F1": [
+  8,
+  8,
+  true
+ ],
+ "F2": [
+  {
+   "second forecast": 0.03341604225835787,
+   "pooled tail": 0.05558803440912201,
+   "bell curve per question": 0.0852324533278574,
+   "kernel per question (Kay 2008)": 0.057751220116886326,
+   "logistic in ln M": 0.12358088901137906,
+   "straight line in ln M": 0.07559454229646007,
+   "guaranteed floor": 0.18588187068130407
+  },
+  true,
+  "In 3 of 200 draws of keyword search all strangers of a question score the same. Bell curves and kernel then divide by zero. Such a question counts as won or lost outright, a rule chosen after the run (f2_ties.py)."
+ ],
+ "F3": [
+  0.048713096935412925,
+  true
+ ],
+ "F4": [
+  {
+   "bm25": -0.047369164394009955,
+   "minilm": 0.028992253742753604,
+   "bge": 0.017118021913206882,
+   "e5": 0.019878852388186208
+  },
+  true
+ ],
+ "F5": [
+  0.875,
+  0.75725,
+  10,
+  true
+ ],
+ "F6": [
+  [
+   8,
+   7
+  ],
+  {
+   "bm25, whole": {
+    "K": 43695.48248016021,
+    "largest deviation": 0.003465237551372069,
+    "from 256 to 1024": 0.0026469577140110223,
+    "from 256 to 4096": -0.0029954592997978313,
+    "true at 16, 64, 256, 1024, 4096": [
+     0.98399,
+     0.96564,
+     0.92856,
+     0.86383,
+     0.76734
+    ]
+   },
+   "bm25, piece": {
+    "K": 24587.660736455156,
+    "largest deviation": 0.031150031766619235,
+    "from 256 to 1024": -0.034677352025941466,
+    "from 256 to 4096": -0.09587934862269354,
+    "true at 16, 64, 256, 1024, 4096": [
+     0.94636,
+     0.92067,
+     0.879,
+     0.81855,
+     0.74036
+    ]
+   },
+   "minilm, whole": {
+    "K": 25539.971150376303,
+    "largest deviation": 0.014826095685911311,
+    "from 256 to 1024": 0.02008561580376933,
+    "from 256 to 4096": 0.05119770834153059,
+    "true at 16, 64, 256, 1024, 4096": [
+     0.98785,
+     0.96751,
+     0.92375,
+     0.83804,
+     0.70024
+    ]
+   },
+   "minilm, piece": {
+    "K": 58279.168915109076,
+    "largest deviation": 0.0037220282302102836,
+    "from 256 to 1024": 0.006086380529321311,
+    "from 256 to 4096": 0.008162484927392577,
+    "true at 16, 64, 256, 1024, 4096": [
+     0.98748,
+     0.97189,
+     0.9405,
+     0.88145,
+     0.78959
+    ]
+   },
+   "bge, whole": {
+    "K": 39026.6490212429,
+    "largest deviation": 0.006347808242044617,
+    "from 256 to 1024": 0.009123874009526411,
+    "from 256 to 4096": 0.02253134036912474,
+    "true at 16, 64, 256, 1024, 4096": [
+     0.98567,
+     0.96726,
+     0.93156,
+     0.8626,
+     0.75002
+    ]
+   },
+   "bge, piece": {
+    "K": 55659.05183552981,
+    "largest deviation": 0.009764500420184286,
+    "from 256 to 1024": -0.010118007184188316,
+    "from 256 to 4096": -0.0362859466209019,
+    "true at 16, 64, 256, 1024, 4096": [
+     0.98137,
+     0.96079,
+     0.92684,
+     0.8736,
+     0.79598
+    ]
+   },
+   "e5, whole": {
+    "K": 155437.65535274608,
+    "largest deviation": 0.011166777174453468,
+    "from 256 to 1024": 0.013924516990254654,
+    "from 256 to 4096": 0.04642756779910828,
+    "true at 16, 64, 256, 1024, 4096": [
+     0.99623,
+     0.9894,
+     0.97224,
+     0.93198,
+     0.8509
+    ]
+   },
+   "e5, piece": {
+    "K": 144784.25256274545,
+    "largest deviation": 0.00414525224867246,
+    "from 256 to 1024": -0.0031085081087705024,
+    "from 256 to 4096": -0.0163979726165574,
+    "true at 16, 64, 256, 1024, 4096": [
+     0.98806,
+     0.9768,
+     0.95584,
+     0.91841,
+     0.86018
+    ]
+   }
+  },
+  true,
+  true
+ ],
+ "F7": [
+  {
+   "1024": {
+    "one count": 0.05325796080077786,
+    "second forecast": 0.03221336426518776,
+    "mean of both": 0.03624170790641466
+   },
+   "4096": {
+    "one count": 0.08799088871972725,
+    "second forecast": 0.04795351414443574,
+    "mean of both": 0.055986243489481884
+   }
+  },
+  true,
+  false,
+  {
+   "bm25, whole": {
+    "1024": {
+     "one count": 0.05445409089656854,
+     "second forecast": 0.03341177974211225,
+     "mean of both": 0.0389020379835645
+    },
+    "4096": {
+     "one count": 0.0850127163183574,
+     "second forecast": 0.05341248327574454,
+     "mean of both": 0.0559524766181474
+    }
+   },
+   "bm25, piece": {
+    "1024": {
+     "one count": 0.09658694083034268,
+     "second forecast": 0.04063637273362414,
+     "mean of both": 0.06394269768269742
+    },
+    "4096": {
+     "one count": 0.15976218306870657,
+     "second forecast": 0.04857120734094443,
+     "mean of both": 0.09392294389769389
+    }
+   },
+   "minilm, whole": {
+    "1024": {
+     "one count": 0.06155503153148774,
+     "second forecast": 0.03953354660921819,
+     "mean of both": 0.039728821298050526
+    },
+    "4096": {
+     "one count": 0.10272857312860108,
+     "second forecast": 0.059208135035493034,
+     "mean of both": 0.06547497493647939
+    }
+   },
+   "minilm, piece": {
+    "1024": {
+     "one count": 0.05581420446401797,
+     "second forecast": 0.033171538271884835,
+     "mean of both": 0.037958494813662084
+    },
+    "4096": {
+     "one count": 0.08830449477850998,
+     "second forecast": 0.048879597357977075,
+     "mean of both": 0.05635281864704059
+    }
+   },
+   "bge, whole": {
+    "1024": {
+     "one count": 0.05593966660632194,
+     "second forecast": 0.03584419747186584,
+     "mean of both": 0.04024211765671549
+    },
+    "4096": {
+     "one count": 0.08947753011315886,
+     "second forecast": 0.0503528620984129,
+     "mean of both": 0.05889814151497612
+    }
+   },
+   "bge, piece": {
+    "1024": {
+     "one count": 0.06088305989669643,
+     "second forecast": 0.03249349750014646,
+     "mean of both": 0.04054621204448963
+    },
+    "4096": {
+     "one count": 0.09961105930665802,
+     "second forecast": 0.04651080410349786,
+     "mean of both": 0.06078446227130106
+    }
+   },
+   "e5, whole": {
+    "1024": {
+     "one count": 0.03518902015223789,
+     "second forecast": 0.028431279151175604,
+     "mean of both": 0.02540323538773553
+    },
+    "4096": {
+     "one count": 0.06009397665083333,
+     "second forecast": 0.04489928978662672,
+     "mean of both": 0.041575341727215616
+    }
+   },
+   "e5, piece": {
+    "1024": {
+     "one count": 0.05016678215390517,
+     "second forecast": 0.02380612658683561,
+     "mean of both": 0.03357136623783468
+    },
+    "4096": {
+     "one count": 0.08772969834060224,
+     "second forecast": 0.03787039648460679,
+     "mean of both": 0.05283172183987848
+    }
+   }
+  }
+ ],
+ "miss of the mean forecast at 1024": {
+  "bm25, whole": 0.0036706154322982965,
+  "bm25, piece": -0.021964250408962438,
+  "minilm, whole": -0.011417466505162843,
+  "minilm, piece": -0.005822554804170932,
+  "bge, whole": -0.014560541071982569,
+  "bge, piece": -0.00622368386565908,
+  "e5, whole": -0.019938541987378433,
+  "e5, piece": -0.0017203171214242863
+ },
+ "pairs": [
+  {
+   "store": "whole",
+   "better": "bm25",
+   "worse": "minilm",
+   "difference at 4096": 0.06710254949299099,
+   "counts": true,
+   "forecast names the better one": 0.87,
+   "count among 64 names the better one": 0.4475,
+   "difference at 1024": 0.025795418688870364,
+   "difference at 128": 0.00045883391230705506
+  },
+  {
+   "store": "whole",
+   "better": "bm25",
+   "worse": "bge",
+   "difference at 4096": 0.01731775504524402,
+   "counts": false,
+   "forecast names the better one": 0.79,
+   "count among 64 names the better one": 0.43,
+   "difference at 1024": 0.0012267547906976706,
+   "difference at 128": -0.0023750400088947687
+  },
+  {
+   "store": "whole",
+   "better": "e5",
+   "worse": "bm25",
+   "difference at 4096": 0.08355902006412008,
+   "counts": true,
+   "forecast names the better one": 0.695,
+   "count among 64 names the better one": 0.845,
+   "difference at 1024": 0.06815340980270179,
+   "difference at 128": 0.03266044573955662
+  },
+  {
+   "store": "whole",
+   "better": "bge",
+   "worse": "minilm",
+   "difference at 4096": 0.04978479444774697,
+   "counts": true,
+   "forecast names the better one": 0.74,
+   "count among 64 names the better one": 0.51,
+   "difference at 1024": 0.024568663898172693,
+   "difference at 128": 0.002833873921201824
+  },
+  {
+   "store": "whole",
+   "better": "e5",
+   "worse": "minilm",
+   "difference at 4096": 0.15066156955711107,
+   "counts": true,
+   "forecast names the better one": 0.99,
+   "count among 64 names the better one": 0.8225,
+   "difference at 1024": 0.09394882849157216,
+   "difference at 128": 0.033119279651863676
+  },
+  {
+   "store": "whole",
+   "better": "e5",
+   "worse": "bge",
+   "difference at 4096": 0.1008767751093641,
+   "counts": true,
+   "forecast names the better one": 0.955,
+   "count among 64 names the better one": 0.815,
+   "difference at 1024": 0.06938016459339946,
+   "difference at 128": 0.030285405730661852
+  },
+  {
+   "store": "piece",
+   "better": "minilm",
+   "worse": "bm25",
+   "difference at 4096": 0.04922971263120979,
+   "counts": true,
+   "forecast names the better one": 0.83,
+   "count among 64 names the better one": 0.94,
+   "difference at 1024": 0.0628987177631053,
+   "difference at 128": 0.05687625390963369
+  },
+  {
+   "store": "piece",
+   "better": "bge",
+   "worse": "bm25",
+   "difference at 4096": 0.055619380563206255,
+   "counts": true,
+   "forecast names the better one": 0.825,
+   "count among 64 names the better one": 0.895,
+   "difference at 1024": 0.05504609062103105,
+   "difference at 128": 0.04365534347496447
+  },
+  {
+   "store": "piece",
+   "better": "e5",
+   "worse": "bm25",
+   "difference at 4096": 0.11981927710508733,
+   "counts": true,
+   "forecast names the better one": 0.985,
+   "count among 64 names the better one": 0.9775,
+   "difference at 1024": 0.09985141556430166,
+   "difference at 128": 0.06590381442121596
+  },
+  {
+   "store": "piece",
+   "better": "bge",
+   "worse": "minilm",
+   "difference at 4096": 0.006389667931996468,
+   "counts": false,
+   "forecast names the better one": 0.505,
+   "count among 64 names the better one": 0.3425,
+   "difference at 1024": -0.007852627142074242,
+   "difference at 128": -0.01322091043466922
+  },
+  {
+   "store": "piece",
+   "better": "e5",
+   "worse": "minilm",
+   "difference at 4096": 0.07058956447387754,
+   "counts": true,
+   "forecast names the better one": 0.935,
+   "count among 64 names the better one": 0.5975,
+   "difference at 1024": 0.036952697801196366,
+   "difference at 128": 0.009027560511582267
+  },
+  {
+   "store": "piece",
+   "better": "e5",
+   "worse": "bge",
+   "difference at 4096": 0.06419989654188107,
+   "counts": true,
+   "forecast names the better one": 0.925,
+   "count among 64 names the better one": 0.7225,
+   "difference at 1024": 0.04480532494327061,
+   "difference at 128": 0.022248470946251486
+  }
+ ],
+ "F2 as systems.py printed it": [
+  {
+   "second forecast": 0.03341604225835787,
+   "pooled tail": 0.05558803440912201,
+   "bell curve per question": null,
+   "kernel per question (Kay 2008)": null,
+   "logistic in ln M": 0.12358088901137906,
+   "straight line in ln M": 0.07559454229646007,
+   "guaranteed floor": 0.18588187068130407
+  },
+  false
+ ]
+}

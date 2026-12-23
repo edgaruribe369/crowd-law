@@ -1,0 +1,126 @@
+{
+ "run": "exam",
+ "candidates": 16,
+ "places": 128,
+ "patches": 176,
+ "questions": 2048,
+ "small bells per patch": 55.57954545454545,
+ "words of a question": 23.51025390625,
+ "width": 576,
+ "kinds": {
+  "without name": {
+   "big bell alone": 0.4521484375,
+   "small bells under the loudest": 0.634765625,
+   "all small bells, no big ones": 0.666015625,
+   "right one among the candidates": 0.876953125,
+   "gain in right places, se over places": [
+    0.1826171875,
+    0.020183015125199072
+   ],
+   "answers, big bell alone": 0.4306640625,
+   "answers, small bells": 0.5966796875,
+   "gain in right answers, se over places": [
+    0.166015625,
+    0.019016184648594572
+   ],
+   "by number of candidates": {
+    "1": 0.4521484375,
+    "2": 0.5029296875,
+    "4": 0.556640625,
+    "8": 0.5986328125,
+    "16": 0.634765625,
+    "32": 0.6572265625
+   }
+  },
+  "with name": {
+   "big bell alone": 0.9541015625,
+   "small bells under the loudest": 0.9482421875,
+   "all small bells, no big ones": 0.947265625,
+   "right one among the candidates": 0.9970703125,
+   "gain in right places, se over places": [
+    -0.005859375,
+    0.010269365075409594
+   ],
+   "answers, big bell alone": 0.857421875,
+   "answers, small bells": 0.853515625,
+   "gain in right answers, se over places": [
+    -0.00390625,
+    0.01036978356137408
+   ],
+   "by number of candidates": {
+    "1": 0.9541015625,
+    "2": 0.9599609375,
+    "4": 0.95703125,
+    "8": 0.951171875,
+    "16": 0.9482421875,
+    "32": 0.947265625
+   }
+  }
+ },
+ "forecast from the first 32 patches, all small bells": {
+  "with name": {
+   "8": {
+    "right bell": 1.0,
+    "forecast": 0.994523392431573,
+    "questions": 64
+   },
+   "16": {
+    "right bell": 0.9765625,
+    "forecast": 0.988692873957557,
+    "questions": 128
+   },
+   "32": {
+    "right bell": 0.978448275862069,
+    "forecast": 0.9782720607317803,
+    "questions": 232
+   },
+   "64": {
+    "right bell": 0.9482758620689655,
+    "forecast": 0.9609221516143025,
+    "questions": 464
+   },
+   "128": {
+    "right bell": 0.9318181818181818,
+    "forecast": 0.9353898912814221,
+    "questions": 880
+   },
+   "176": {
+    "right bell": 0.947265625,
+    "forecast": 0.9209490041378735,
+    "questions": 1024
+   }
+  },
+  "without name": {
+   "8": {
+    "right bell": 0.9375,
+    "forecast": 0.9325721413514981,
+    "questions": 64
+   },
+   "16": {
+    "right bell": 0.875,
+    "forecast": 0.9020744752515713,
+    "questions": 128
+   },
+   "32": {
+    "right bell": 0.8405172413793104,
+    "forecast": 0.8559348563755076,
+    "questions": 232
+   },
+   "64": {
+    "right bell": 0.771551724137931,
+    "forecast": 0.7928344668729482,
+    "questions": 464
+   },
+   "128": {
+    "right bell": 0.6636363636363637,
+    "forecast": 0.7189208857696595,
+    "questions": 880
+   },
+   "176": {
+    "right bell": 0.666015625,
+    "forecast": 0.6835925562883428,
+    "questions": 1024
+   }
+  }
+ }
+}

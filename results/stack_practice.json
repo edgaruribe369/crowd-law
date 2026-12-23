@@ -1,0 +1,96 @@
+{
+ "first ear (layer 5), frozen, flat row": {
+  "without name": {
+   "among its 3 siblings": 0.6357421875,
+   "among all 128": 0.451171875
+  },
+  "with name": {
+   "among its 3 siblings": 0.9931640625,
+   "among all 128": 0.9609375
+  }
+ },
+ "right parent by the first ear": [
+  0.7119140625,
+  0.9677734375
+ ],
+ "second ear (layer 15), nobody awake, flat row": {
+  "without name": {
+   "among its 3 siblings": 0.5712890625,
+   "among all 128": 0.2578125
+  },
+  "with name": {
+   "among its 3 siblings": 0.8623046875,
+   "among all 128": 0.6396484375
+  }
+ },
+ "both frozen ears added": {
+  "without name": {
+   "among its 3 siblings": 0.625,
+   "among all 128": 0.4130859375
+  },
+  "with name": {
+   "among its 3 siblings": 0.9638671875,
+   "among all 128": 0.8974609375
+  }
+ },
+ "second ear, one patch for all places awake, flat row": {
+  "without name": {
+   "among its 3 siblings": 0.5849609375,
+   "among all 128": 0.35546875
+  },
+  "with name": {
+   "among its 3 siblings": 0.892578125,
+   "among all 128": 0.7734375
+  }
+ },
+ "one patch for all places, added to the first ear": {
+  "without name": {
+   "among its 3 siblings": 0.6416015625,
+   "among all 128": 0.4638671875
+  },
+  "with name": {
+   "among its 3 siblings": 0.982421875,
+   "among all 128": 0.947265625
+  }
+ },
+ "second ear, the right parent awake": {
+  "without name": {
+   "among its 3 siblings": 0.5458984375,
+   "among all 128": 0.5458984375
+  },
+  "with name": {
+   "among its 3 siblings": 0.81640625,
+   "among all 128": 0.81640625
+  }
+ },
+ "the right parent awake, added to the first ear": {
+  "without name": {
+   "among its 3 siblings": 0.626953125,
+   "among all 128": 0.626953125
+  },
+  "with name": {
+   "among its 3 siblings": 0.9619140625,
+   "among all 128": 0.9619140625
+  }
+ },
+ "the whole stack: first ear wakes a parent, second ear picks the child": {
+  "without name": {
+   "among its 3 siblings": 0.533203125,
+   "among all 128": 0.396484375
+  },
+  "with name": {
+   "among its 3 siblings": 0.806640625,
+   "among all 128": 0.7939453125
+  }
+ },
+ "the whole stack, both ears added for the child": {
+  "without name": {
+   "among its 3 siblings": 0.62109375,
+   "among all 128": 0.44921875
+  },
+  "with name": {
+   "among its 3 siblings": 0.9599609375,
+   "among all 128": 0.9345703125
+  }
+ }
+}

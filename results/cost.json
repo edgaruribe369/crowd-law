@@ -1,0 +1,12 @@
+{
+ "numbers in a patch": 253440,
+ "share of the model's weights": 0.0018841020326891703,
+ "megabytes of a patch, 16 bits per number": 0.50688,
+ "graphics chip, texts read": 368,
+ "graphics chip, seconds": 156,
+ "graphics chip, how measured": "clock times of the first saved group of eight texts (19:22:51) and of the last one before the chip hung (19:25:27); eight texts at a time, 16 steps each",
+ "processor, seconds for the last eight texts, with loading the model": 48,
+ "tokens of a text, mean": 98.0,
+ "tokens of a question, mean": 24.51025390625,
+ "tokens of a question with the name, mean": 26.5849609375
+}

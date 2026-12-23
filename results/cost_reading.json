@@ -1,0 +1,6 @@
+{
+ "reading eight texts once, seconds": 1.377191125007812,
+ "training on them for 16 steps, seconds": 58.08652233198518,
+ "one training costs as much as so many readings": 42.17753170000692,
+ "how measured": "processor, two threads, 32-bit numbers, median of 5 and of 3 runs of 4 steps, times 4"
+}

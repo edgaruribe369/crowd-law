@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+type: software
+title: "crowd-law: how many sleeping patches fit under one frozen model"
+abstract: "Many small sets of weights can sleep under one frozen language model, one for each customer, project or place, and wake up when the model's own neurons recognize the context. This project says how many fit before the model mixes them up. If every memory is judged on its own and the loudest wins, twice as many rivals at worst square the accuracy, and no doubling costs more than 25 points. A forecast for a thousand contexts can be made from 64 of them and the frozen model alone. With a small living bank to try out, the proofs, and all results."
+authors:
+  - family-names: Uribe
+    given-names: Edgar
+repository-code: "https://github.com/edgaruribe369/crowd-law"
+url: "https://github.com/edgaruribe369/crowd-law"
+license: Apache-2.0
+date-released: 2026-12-23
+keywords:
+  - "large language models"
+  - "LoRA"
+  - "memory"
+  - "continual learning"
+  - "tool selection"
+  - "retrieval"
+  - "capacity"
